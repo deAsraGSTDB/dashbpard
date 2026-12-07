@@ -1,0 +1,14 @@
+node_modules
+dist
+.RData
+.Rhistory
+.rscignore
+rsconnect
+*.R
+councilminutes
+dash4
+Asuse
+jason_asuse
+functions
+data/IndiaGeoJson.geojson
+data/india-states-full (1).geojson

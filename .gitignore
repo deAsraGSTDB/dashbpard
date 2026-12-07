@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vercel/
+.RData
+.Rhistory
+rsconnect/
+Asuse/
+jason_asuse/
+public/vendor/
+public/data/
+public/minute-reader.html
+public/deasra_foundation_logo.jpg
+public/flame_logo.png
+data/IndiaGeoJson.geojson
+data/india-states-full (1).geojson
+www/desktop.ini
